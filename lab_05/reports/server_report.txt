@@ -1,0 +1,21 @@
+=== SERVER INFO ===
+======================================
+Maintainer : Atay
+Host       : T04-aatay
+Date       : 2026-12-17
+User       : aatay
+Uptime     : up 1 week, 1 day, 20 hours, 10 minutes
+======================================
+
+=== SERVICE STATUS ===
+[OK] Service 'ssh' is active.
+[DOWN] Service 'nginx' is inactive or does not exist.
+
+=== DISK USAGE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        27G  2.6G   24G  10% /
+
+=== MEMORY USAGE ===
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       524Mi       2.1Gi       1.2Mi       1.5Gi       3.2Gi
+Swap:             0B          0B          0B
